@@ -221,6 +221,21 @@ a:hover { color: var(--accent); }
   margin-top: 2px;
 }
 
+/* Status pill beside a title, e.g. an internship that hasn't started yet. */
+.badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 6px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--accent);
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 9.5px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  vertical-align: 2px;
+}
+
 /* Repo link beside a project title: an icon rather than a second text link,
    kept in the faint meta colour so the project name stays the main target. */
 .repo {
