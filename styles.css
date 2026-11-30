@@ -221,19 +221,21 @@ a:hover { color: var(--accent); }
   margin-top: 2px;
 }
 
-/* Status pill beside a title, e.g. an internship that hasn't started yet. */
+/* Status tag beside a title, e.g. an internship that hasn't started yet.
+   Set in the body serif (italic, like a marginal note) on a faint accent
+   wash. Spacing comes from the space before it in the markup rather than a
+   margin, so it sits flush left when it wraps onto its own line. */
 .badge {
   display: inline-block;
-  margin-left: 8px;
-  padding: 1px 6px;
-  border: 1px solid var(--accent);
+  padding: 0 8px 1px;
   border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
   color: var(--accent);
-  font-family: 'IBM Plex Mono', ui-monospace, monospace;
-  font-size: 9.5px;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  vertical-align: 2px;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.45;
+  vertical-align: 1px;
+  white-space: nowrap;
 }
 
 /* Repo link beside a project title: an icon rather than a second text link,
