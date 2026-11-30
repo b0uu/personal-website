@@ -222,26 +222,23 @@ a:hover { color: var(--accent); }
 }
 
 /* Status tag beside a title, e.g. an internship that hasn't started yet.
-   The title becomes a wrapping flex row so the gap only exists between the
-   text and the tag: on a narrow screen the tag drops to its own line flush
-   left, with no stray indent. Baseline alignment puts "Incoming" on the same
-   baseline as the title text. */
-.title-badged {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  column-gap: 8px;
-  row-gap: 3px;
-}
+   It is glued to the title's last word (.nowrap), so on a narrow screen the
+   two wrap together and the tag never ends up alone on its own line. As an
+   inline-block it shares the title's baseline. The padding is tuned to EB
+   Garamond's metrics: it centres the lowercase letters in the pill and
+   leaves room under the "g". The negative block margins keep the pill from
+   making the title's line taller than the other titles. */
+.nowrap { white-space: nowrap; }
 
 .badge {
-  padding: 2px 7px 1px;
+  display: inline-block;
+  margin: -2px 0 -2px 8px;
+  padding: 3px 8px 4px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 16%, transparent);
   color: var(--accent);
   font-size: 12.5px;
-  line-height: 1.2;
-  white-space: nowrap;
+  line-height: 1;
 }
 
 /* Repo link beside a project title: an icon rather than a second text link,
