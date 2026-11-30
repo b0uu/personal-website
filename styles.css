@@ -222,7 +222,7 @@ a:hover { color: var(--accent); }
 }
 
 /* Status tag beside a title, e.g. an internship that hasn't started yet.
-   Set in the body serif (italic, like a marginal note) on a faint accent
+   Set in the body serif on a faint accent
    wash. Spacing comes from the space before it in the markup rather than a
    margin, so it sits flush left when it wraps onto its own line. */
 .badge {
@@ -232,7 +232,6 @@ a:hover { color: var(--accent); }
   background: color-mix(in srgb, var(--accent) 16%, transparent);
   color: var(--accent);
   font-size: 13px;
-  font-style: italic;
   line-height: 1.45;
   vertical-align: 1px;
   white-space: nowrap;
